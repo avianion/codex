@@ -6924,8 +6924,6 @@ impl ChatWidget {
             false
         };
 
-        self.flush_active_cell();
-
         if !merged_header && let Some(cell) = session_info_cell {
             self.add_boxed_history(cell);
         }
